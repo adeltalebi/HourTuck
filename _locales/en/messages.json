@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "HourTuck"
+  },
+  "extDescription": {
+    "message": "Choose the hours shown in Google Calendar’s Day and Week views in half-hour steps. Click to switch back to all 24 hours."
+  }
+}
