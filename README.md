@@ -1,19 +1,43 @@
-<img src="icons/128.png" width="76" height="76" alt="HourTuck clock">
+<p align="center">
+  <img src="icons/128.png" width="80" height="80" alt="HourTuck clock">
+</p>
 
-# HourTuck
+<h1 align="center">HourTuck</h1>
 
-**Start your Google Calendar view at the hour you choose.** If you start at 07:00, the first seven hours of the day can stay out of the way. Switch to **All 24 hours** whenever you need to check an early flight or a late meeting.
+<p align="center"><strong>Your Calendar. Your Hours. Your Privacy.</strong></p>
 
-HourTuck is a Chrome extension by [Optimum DM Corp.](https://opdm.ca/). It adjusts the scrollable time grid in Day and Week views. Your events, reminders and time zones stay unchanged.
+<p align="center">Start your Google Calendar view at 7 AM, or whenever your day begins.</p>
 
-## Try it
+<p align="center">
+  <a href="https://github.com/adeltalebi/HourTuck/releases/tag/v1.1.0"><strong>Try the pre-release</strong></a> &nbsp;·&nbsp;
+  <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp;
+  <a href="LICENSE">MIT license</a> &nbsp;·&nbsp;
+  <a href="https://opdm.ca/">Optimum DM Corp.</a>
+</p>
 
-1. Download the extension ZIP from [Releases](https://github.com/adeltalebi/HourTuck/releases) or download the repository as a ZIP from **Code**. Extract the ZIP into a folder you will keep.
-2. In Chrome, open `chrome://extensions`, turn on **Developer mode** and choose **Load unpacked**. Select the folder that contains `manifest.json`.
-3. In Google Calendar, switch to **Day** or **Week** and click the HourTuck icon. Choose your hours in 30-minute steps. The default is **07:00–23:00**.
-4. Choose **Allow temporary access** to apply the range. If prompted, click the extension icon again in the calendar tab. After a full page reload, click the icon to reapply your hours.
+The first shift starts at 7. A supplier calls at 10:30. See both at a glance in Google Calendar’s **Day** or **Week** view in desktop Chrome. Need to check the overnight test? Choose **All 24 hours**. Your events, reminders and time zones stay the same.
 
-You can open `popup.html` locally to preview the controls without installing the extension. The preview cannot change a calendar.
+- **Free and open source.** No extra account, ads, analytics or tracking.
+- **You decide when to start.** No mandatory permissions at install. Preview the controls without tab access.
+- **Your settings stay in your browser.** HourTuck sends no calendar data to Optimum DM Corp. or anyone else.
+- **Four languages.** English, French, Persian and Arabic.
+
+[![A simulated week moves from midnight to the 07:00 shift handover and back. The 02:00 test reappears.](media/HourTuck-Demo.gif)](media/HourTuck-Demo.mp4)
+
+[20-second video](media/HourTuck-Demo.mp4) · [Still image](media/HourTuck-Poster.png) · [Text version](media/README.md) · Fictional schedule
+
+If HourTuck helps you see your day more clearly, **★ Star** this repository so you can find it again.
+
+## Try it in Chrome
+
+1. Open [HourTuck 1.1.0 on GitHub](https://github.com/adeltalebi/HourTuck/releases/tag/v1.1.0). Download **HourTuck-1.1.0.zip** under **Assets** and extract it to a folder you will keep.
+2. In Chrome, open `chrome://extensions`, turn on **Developer mode** and choose **Load unpacked**. Select the folder containing `manifest.json`.
+3. Open Google Calendar in **Day** or **Week** view. Click the HourTuck icon. Select **Custom hours** and choose one range within a day in half-hour steps. The default is **07:00–23:00**.
+4. On first use, choose **Allow temporary access** to apply your hours. Click the icon again if prompted. After a full page reload, click it again to reapply your saved choice.
+
+**Working overnight?** A range cannot cross midnight. Use **All 24 hours** to check both dates. Hiding hours on your screen does not block bookings or change the times others can invite you.
+
+You can open `popup.html` locally to preview the controls without installing the extension. This preview cannot change a calendar.
 
 ## Languages
 
@@ -35,11 +59,11 @@ Installation requests no mandatory permissions. Previewing hours works without t
 | `activeTab` | Checks the current tab’s address locally when you invoke HourTuck. Temporary access to a tab can continue across same-origin navigation. |
 | `scripting` | Runs the bundled display code in the top frame only on supported paths at `https://calendar.google.com`. |
 
-**Turn off access** removes the permissions. Reload any other tabs you previously adjusted to restore them. See the [privacy policy](PRIVACY.md) for details on local preferences and page access.
+While active in the tab, HourTuck watches for changes to the time grid, even after you close the popup. It does not extract event titles, descriptions, guest lists or meeting links. **Turn off access** removes the permissions. Reload any other tabs you previously adjusted to restore them. See the [privacy policy](PRIVACY.md) for details on local preferences and page access.
 
 ## Development
 
-The repository root is the unpacked extension. There is no build step or package installation. To run the checks with Node.js 20 or newer, use the following commands from the root.
+The repository root can be loaded as an unpacked extension. The release ZIP omits the demo media and tests. There is no build step or package installation. To run the checks with Node.js 20 or newer, use the following commands from the root.
 
 ```sh
 node check.test.cjs
