@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "HourTuck"
+  },
+  "extDescription": {
+    "message": "Choisissez les heures à afficher dans les vues Jour et Semaine de Google Agenda, par tranches de 30 minutes."
+  }
+}
